@@ -16,17 +16,7 @@ I am an M.Sc. student in Computer Science working at the intersection of AI rese
 
 ## Selected projects
 
-**Retrieval-Augmented Generation**  
-LLMs, embeddings, semantic search and document retrieval for practical AI applications.
-
-**Biomedical Relation Extraction**  
-BERT and BioBERT for drug–drug interaction detection.
-
-**Neural Differential Equation Solvers**  
-Neural network methods for scientific computing.
-
-**Temporal Graph Neural Networks**  
-Spatiotemporal prediction for bike-sharing systems.
+<img src="assets/black-selected-projects-product.svg" width="100%" alt="Retrieval-Augmented Generation: LLMs, embeddings, semantic search and document retrieval for practical AI applications. Biomedical Relation Extraction: BERT and BioBERT for drug–drug interaction detection. Neural Differential Equation Solvers: Neural network methods for scientific computing. Temporal Graph Neural Networks: Spatiotemporal prediction for bike-sharing systems." />
 
 ## Technical stack
 
