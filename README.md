@@ -8,7 +8,7 @@
 
 ## About me
 
-I am an M.Sc. student in Computer Science with a background in machine learning, natural language processing and scientific computing. I am interested in representation learning, language models and their applications to scientific problems, with an emphasis on reproducible experiments and careful evaluation.
+I am an M.Sc. student in Computer Science working at the intersection of AI research and practical AI engineering. My interests span machine learning, NLP, language models and information retrieval, with a focus on translating research ideas into useful, real-world AI products. I value rigorous experimentation, reproducible results, efficient implementations and practical evaluation.
 
 ## Research interests
 
@@ -16,9 +16,17 @@ I am an M.Sc. student in Computer Science with a background in machine learning,
 
 ## Selected projects
 
-<img src="assets/black-selected-projects.svg" width="100%" alt="Selected projects: retrieval-augmented generation — LLMs, embeddings and semantic retrieval; biomedical relation extraction — BERT and BioBERT; neural differential equation solvers — scientific machine learning; temporal graph neural networks — spatiotemporal prediction." />
+**Retrieval-Augmented Generation**  
+LLMs, embeddings, semantic search and document retrieval for practical AI applications.
 
-[Explore my repositories](https://github.com/pegahmn?tab=repositories)
+**Biomedical Relation Extraction**  
+BERT and BioBERT for drug–drug interaction detection.
+
+**Neural Differential Equation Solvers**  
+Neural network methods for scientific computing.
+
+**Temporal Graph Neural Networks**  
+Spatiotemporal prediction for bike-sharing systems.
 
 ## Technical stack
 
